@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Noise Monitor</title>
+        <style>
+            body {
+                font-family: sans-serif;
+                background: #0b0b0b;
+                color: #ffffff;
+                text-align: center;
+            }
+
+            canvas {
+                margin: 0px;
+                position: absolute;
+                width: 98vw;
+                height: 99vh;
+                pointer-events: none;
+                z-index: -10;
+            }
+
+            #canvas-container {
+                display: flex;
+                justify-content: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="canvas-container">
+            <canvas id="canvas-monitor"></canvas>
+        </div>
+
+        <h1>Noise Monitor</h1>
+        <p>Click Enable to start monitoring</p>
+
+        <p id="soundlevel">Sound Level: 0</p>
+
+        <button id="startBtn">Enable Monitor</button>
+
+        <script src="noisemonitor.js"></script>
+    </body>
+</html>

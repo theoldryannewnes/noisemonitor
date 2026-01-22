@@ -1,2 +1,2 @@
 # noisemonitor
-An HTML5 app to monitor surrounding noise levels. Runs in a browser, completely frontend.
+An HTML5 app to monitor noise levels. Runs in a browser, completely frontend.
